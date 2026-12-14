@@ -98,6 +98,15 @@
       const markdown = await response.text();
       const html = marked.parse(markdown);
       mount.replaceChildren(wrapModuleHtml(html));
+      if (typeof renderMathInElement === "function") {
+        renderMathInElement(mount, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "$", right: "$", display: false },
+          ],
+          throwOnError: false,
+        });
+      }
       mount.dataset.loaded = "true";
     } catch (error) {
       mount.textContent = `Could not load module notes (${src}).`;

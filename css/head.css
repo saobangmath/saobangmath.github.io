@@ -177,3 +177,9 @@ p:last-child {
 .module-md {
   min-height: 1.5rem;
 }
+
+.module-md .katex-display {
+  margin: 0.85rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
