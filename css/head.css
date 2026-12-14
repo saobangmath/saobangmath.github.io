@@ -183,3 +183,74 @@ p:last-child {
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+.note-md {
+  min-height: 1.5rem;
+}
+
+.note-card .btn-link {
+  color: var(--site-primary);
+}
+
+.note-card .btn-link:hover,
+.note-card .btn-link:focus {
+  color: var(--site-primary-dark);
+}
+
+.note-card .note-md h1:first-of-type {
+  display: none;
+}
+
+.note-md h1 {
+  font-family: var(--font-serif);
+  font-weight: 650;
+  font-size: clamp(1.85rem, 3vw, 2.35rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+  color: var(--site-text);
+}
+
+.note-md h2 {
+  font-family: var(--font-serif);
+  font-weight: 650;
+  font-size: 1.35rem;
+  margin-top: 2.1rem;
+  margin-bottom: 0.75rem;
+  color: var(--site-text);
+}
+
+.note-md p,
+.note-md li {
+  color: var(--site-muted);
+}
+
+.note-md strong {
+  color: var(--site-text);
+  font-weight: 600;
+}
+
+.note-md ul,
+.note-md ol {
+  margin-bottom: 1rem;
+  padding-left: 1.25rem;
+}
+
+.note-md li {
+  margin-bottom: 0.45rem;
+}
+
+.note-md img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0.35rem auto 0.4rem;
+  background: var(--site-surface);
+  border: 1px solid var(--site-rule);
+  border-radius: 0.35rem;
+}
+
+.note-md .katex-display {
+  margin: 0.85rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
