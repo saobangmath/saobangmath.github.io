@@ -39,3 +39,22 @@ This week focuses on continuous-time modeling, starting from the **Markov proper
 **Monte Carlo simulation** is also shown as a way to generate paths under the Black-Scholes model and estimate option prices empirically.
 Finally, the **Vasicek model (1977)** is introduced to simulate a mean-reverting risk-neutral process, commonly used in interest-rate modeling.
 The week culminates with a quiz, which I scored **100%** on.
+
+## Week 5 - Stock Returns, Stylized Facts and Correlated Simulations
+
+This week works with stock returns in both **simple** and **continuously compounded** form:
+
+- Simple return:
+  <span class="math-expr"><var>R</var><sub><var>t</var></sub> = <var>S</var><sub><var>t</var></sub> / <var>S</var><sub><var>t</var>&minus;1</sub> &minus; 1</span>
+- Continuously compounded (log) return:
+  <span class="math-expr"><var>r</var><sub><var>t</var></sub> = ln(<var>S</var><sub><var>t</var></sub> / <var>S</var><sub><var>t</var>&minus;1</sub>)</span>
+- Linked by:
+  <span class="math-expr"><var>R</var><sub><var>t</var></sub> = <var>e</var><sup><var>r</var><sub><var>t</var></sub></sup> &minus; 1</span>
+  and
+  <span class="math-expr"><var>r</var><sub><var>t</var></sub> = ln(1 + <var>R</var><sub><var>t</var></sub>)</span>
+
+Stylized facts of stock returns are then tested against normality using the **Jarque–Bera** test and a **t-test**.
+Finally, correlated stock returns are generated from a covariance matrix via **Cholesky decomposition**, which factors
+<span class="math-expr">&Sigma; = <var>L</var><var>L</var><sup>T</sup></span>
+so that independent shocks can be mapped into jointly correlated returns.
+The week culminates with a quiz, which I scored **94%** on — interesting in that it uses **yfinance** to pull real stock data and compute relevant return metrics across different tickers.
