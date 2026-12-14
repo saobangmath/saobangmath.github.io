@@ -61,15 +61,13 @@ body {
 
 .hero-portrait {
   display: block;
-  width: 100%;
-  max-width: 20rem;
-  margin-inline: auto;
+  width: 11.25rem;
+  height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center 20%;
-  border-radius: 0.35rem;
+  border-radius: 0.2rem;
   border: 1px solid var(--site-rule);
-  box-shadow: 0 10px 30px rgba(28, 25, 23, 0.08);
 }
 
 .section-block {
