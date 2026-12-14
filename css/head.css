@@ -80,3 +80,23 @@ p:last-child {
 .math-expr var {
   font-style: italic;
 }
+
+.module-overview p {
+  margin-bottom: 0.75rem;
+}
+
+.module-overview p:last-child {
+  margin-bottom: 0;
+}
+
+.module-week-content p {
+  margin-bottom: 0.75rem;
+}
+
+.module-week-content p:last-child {
+  margin-bottom: 0;
+}
+
+.module-md {
+  min-height: 1.5rem;
+}
