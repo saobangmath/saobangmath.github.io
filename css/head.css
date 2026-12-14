@@ -59,6 +59,19 @@ body {
   max-width: 40rem;
 }
 
+.hero-portrait {
+  display: block;
+  width: 100%;
+  max-width: 20rem;
+  margin-inline: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 0.35rem;
+  border: 1px solid var(--site-rule);
+  box-shadow: 0 10px 30px rgba(28, 25, 23, 0.08);
+}
+
 .section-block {
   scroll-margin-top: 76px;
 }
